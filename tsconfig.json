@@ -37,7 +37,19 @@
     ".next-e2e/types/**/*.ts",
     ".next-e2e/dev/types/**/*.ts",
     ".next-build-production/types/**/*.ts",
-    ".next-build-production/dev/types/**/*.ts"
+    ".next-build-production/dev/types/**/*.ts",
+    ".next-production-check-20261104/types/**/*.ts",
+    ".next-production-check-20261104/dev/types/**/*.ts",
+    ".next-production-check-20261104-final/types/**/*.ts",
+    ".next-production-check-20261104-final/dev/types/**/*.ts",
+    ".next-build-verify/types/**/*.ts",
+    ".next-build-verify/dev/types/**/*.ts",
+    ".next-build-review-closure/types/**/*.ts",
+    ".next-build-review-closure/dev/types/**/*.ts",
+    ".next-build-alignment-20261110/types/**/*.ts",
+    ".next-build-alignment-20261110/dev/types/**/*.ts",
+    ".next-build-avatar/types/**/*.ts",
+    ".next-build-avatar/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"
